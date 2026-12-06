@@ -149,6 +149,73 @@ int main(void)
 	printf("%d\n", B);
 	printf("End\n");
 	
+	/* 8-Topic Modify Variable Value and Fall-Through */
+	
+	x = 2;
+	int y = 1;
+	
+	switch (x)
+	{
+		case 1:
+			y += 5;
+			break;
+			case 2:
+				x = 3;
+				y += 2;
+				case 3:
+					y *= x;
+					break;
+	}
+	printf("%d\n", x);
+	printf("%d\n", y);
+	printf("End\n");
+	
+	/* 9-Fall-Through and New Valur */
+	
+	x = 2;
+	y = 2;
+	
+	switch (x)
+	{
+		case 1:
+			y += 10;
+			break;
+			case 2:
+				x = 5;
+				y += 1;
+				case 3:
+					y *= x;
+					break;
+					default:
+						y = 0;
+	}
+	printf("%d\n", x);
+	printf("%d\n", y);
+	printf("End\n");
+	
+	/* Switch end */
+	
+	x = 2;
+	y = 2;
+	
+	switch (x)
+	{
+		case 1:
+			y += 10;
+			break;
+			case 2:
+				x = 4;
+				y += 2;
+				default:
+					y *= 2;
+					case 3:
+						y += 1;
+						break;
+	}
+	printf("%d\n", x);
+	printf("%d\n", y);
+	printf("Switch End.\n");
+	
 	return 0;
 	
 }
