@@ -215,6 +215,42 @@ int main(void) //​ ផ្នែកទី១ Concept 1
     printf("Sum = %d\n", sum);
     printf("Final i = %d\n", i);
 
+    // Concept 15
+
+    i = 0;
+    sum = 0;
+
+    while (i < 6)
+    {
+        i++;
+
+        if (i == 2 || i == 4)
+        {
+            continue;
+        }
+
+        sum += i;
+        printf("i = %d, sum = %d\n", i, sum);
+    }
+    printf("Sum = %d\n", sum);
+    printf("Final i = %d\n", i);
+
+    // Concept 16
+
+    i = 1;
+
+    while (i <= 6)
+    {
+        printf("i = %d\n", i);
+        
+        i++;
+        if (i == 3)
+        {
+            continue;
+        }
+    }
+    printf("Final i = %d\n", i);
+
 
     return 0;
 }
