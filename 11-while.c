@@ -237,20 +237,42 @@ int main(void) //​ ផ្នែកទី១ Concept 1
 
     // Concept 16
 
+   
+
+    // Concept 17 Infinite Loop (Debugging)
+
     i = 1;
 
-    while (i <= 6)
+    while (i <= 5)
     {
-        printf("i = %d\n", i);
-        
-        i++;
         if (i == 3)
         {
+            i++;
             continue;
         }
+        printf("i = %d\n", i);
+        i++;
     }
     printf("Final i = %d\n", i);
 
+    // Concept 18 Debugging and Counter Update
+
+    i = 1;
+    sum = 0;
+
+    while (i <= 6)
+    {
+        if (i == 2 || i == 4)
+        {
+            continue;
+        }
+        sum += i;
+        printf("i = %d, sum = %d\n", i, sum);
+        i++;
+    }
+    printf("Sum = %d\n", sum);
+    printf("Final i = %d\n", i);
+    printf("Hello!");
 
     return 0;
 }
