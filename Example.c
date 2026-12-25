@@ -21,6 +21,5 @@ int main(void) // Concept 24
 
     printf("Final i = %d\n", i);
     printf("Final j = %d\n", j);
-    
     return 0;
 }
